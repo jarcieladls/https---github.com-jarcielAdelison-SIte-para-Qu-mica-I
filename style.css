@@ -4,7 +4,8 @@ header{
     margin-left: auto;
     margin-right: auto;
     padding: 0%;
-    margin: 0%;
+    margin-left: auto;
+    margin-right: auto;
     outline: none;
     box-sizing: border-box;
 }
@@ -14,6 +15,7 @@ header > div g{
     width: 1200px;
     justify-content: space-between;
     margin: auto;
+    align-items: center;
 
 }
 
@@ -57,15 +59,6 @@ img{
 }
 
 
-footer {
-	color: blueviolet
-	padding: 30px;
-	text-align: center;
-	margin-top: 30px;
-    margin-left: auto;
-    margin-right: auto;
-    
-}
 
 ul {
 	list-style: none;
@@ -81,4 +74,30 @@ li {
 a {
 	color: #ffffff;
 	text-decoration: none;
+}
+
+button{
+    width: 195px;
+    border-radius: 10%
+    mar
+}
+
+footer{
+    justify-content: center;
+    align-items: center;
+    margin-top: 440px;
+}
+
+main > img{
+    width: 1200px;
+    
+}
+main > div{
+    text-align: center;
+    margin-top: 20px;
+    img
+}
+
+section{
+    text-align: center;
 }
